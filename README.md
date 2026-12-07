@@ -13,6 +13,7 @@
       - [Ressources utiles pour compléter ce bloc](#ressources-utiles-pour-compléter-ce-bloc)
     - [Bloc 2 : Concevoir et développer des applications logicielles](#bloc-2--concevoir-et-développer-des-applications-logicielles)
       - [Continuous Deployment (CD)](#continuous-deployment-cd)
+      - [Versionnement](#versionnement)
       - [Sécurisation du système](#sécurisation-du-système)
       - [Bibliographie](#bibliographie)
     - [Bloc 3 : Coordonner et piloter un projet de développement d'applications logicielles](#bloc-3--coordonner-et-piloter-un-projet-de-développement-dapplications-logicielles)
@@ -25,9 +26,9 @@
     - [Sur l'usage des LLMs](#sur-lusage-des-llms)
   - [Ressources utiles](#ressources-utiles)
     - [Les outils pour publier un document technique](#les-outils-pour-publier-un-document-technique)
-    - [Typographie](#typographie)
     - [Outils de dessin (schémas, diagrammes)](#outils-de-dessin-schémas-diagrammes)
     - [Biblio](#biblio)
+
 
 ## La certification *Expert(e) en Développement Logiciel*
 
@@ -88,6 +89,13 @@ Outils: Umlet, dia
 #### Continuous Deployment (CD)
 
 - [Blue-Green Deployment](https://en.wikipedia.org/wiki/Blue%E2%80%93green_deployment). [Consulter l'article de M. Fowler](https://web.archive.org/web/20200110052353/https://martinfowler.com/bliki/BlueGreenDeployment.html) sur le sujet.  
+
+#### Versionnement
+
+- [semantic-release](https://github.com/semantic-release/semantic-release), framework de versionnement
+- [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), spécification de commits pour automatiser des tâches, dont le versionnement
+- [Versionnement Sémantique (*Semver*)](https://semver.org/), spécification du versionnement sémantique
+- [Guide pour rédiger correctement une *Release Note* ou *Changelog*](https://docs.github.com/en/contributing/style-guide-and-content-model/style-guide#release-notes), publié par Github
 
 #### Sécurisation du système
 
@@ -169,7 +177,7 @@ Soutenir c'est *défendre*. C'est le moment de mettre en valeur votre travail. V
 
 ### Sur l'usage des LLMs
 
-Ne rédigez *bêtement* pas avec l'IA : pourquoi prendrait-on le temps de parcourir un document que personne n'a pris le temps d'écrire ? Les IA sont très (très) verbeuses, peu synthétiques, multiplient les sections et sous-sections et leur contenu est souvent lisse et générique. 
+Ne rédigez *bêtement* pas avec l'IA : pourquoi prendrait-on le temps de parcourir un document que personne n'a pris le temps d'écrire ? Les IA sont très (très) verbeuses, peu synthétiques, multiplient les sections et sous-sections et leur contenu est souvent lisse et générique.
 
 Utilisez-là à bon escient, sur des *passages* choisis, comme aide à la reformulation une fois *vos idées posées*.
 
@@ -204,10 +212,6 @@ Une liste (non exhaustive) de solutions :
 
 > **Si ça vous intéresse**, des kits de démarrage seront publiés sur ce dépôt pour une ou deux technologies mentionnées
 
-### Typographie
-
-- [Lexique des règles typographiques en usage à l’Imprimerie nationale](https://les-unpertinents.fr/Manuscrits/Lexique%20des%20r%C3%A8gles%20typographiques%20en%20usage%20%C3%A0%20l%27Imprimerie%20nationale2.pdf), un code typographique en France, publié par l’Imprimerie nationale *depuis* 1971. Un *must have*
-
 ### Outils de dessin (schémas, diagrammes)
 
 - [Umlet](https://www.umlet.com/), excellent outil cross-platform pour réaliser des diagrammes UML *rapidement*, faciles à partager et éditer (dans l'esprit UML 1) ;
@@ -216,5 +220,6 @@ Une liste (non exhaustive) de solutions :
 
 ### Biblio
 
+- [Lexique des règles typographiques en usage à l’Imprimerie nationale](https://les-unpertinents.fr/Manuscrits/Lexique%20des%20r%C3%A8gles%20typographiques%20en%20usage%20%C3%A0%20l%27Imprimerie%20nationale2.pdf), un code typographique en France, publié par l’Imprimerie nationale *depuis* 1971. Un *must have* !
 - [How to speak](https://www.youtube.com/watch?v=Unzc731iCUY), excellente conférence pleine de bons conseils sur comment communiquer vos idées à l'oral et à l'écrit, donnée par [Patrick Winston](https://en.wikipedia.org/wiki/Patrick_Winston). Je **recommande** de la regarder ;
 - [Se former à l'écriture et l'écriture technique](https://github.com/paul-schuhm/ecriture-technique), un dépôt listant de nombreuses ressources pour vous aider à mieux *réfléchir* et *exprimer* vos idées ;
