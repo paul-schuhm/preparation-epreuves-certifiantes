@@ -8,12 +8,6 @@
     - [Peut-on utiliser des projets différents pour chaque bloc de compétences (par exemple un projet pour le bloc 1 et un autre pour les blocs 2 et 3) ?](#peut-on-utiliser-des-projets-différents-pour-chaque-bloc-de-compétences-par-exemple-un-projet-pour-le-bloc-1-et-un-autre-pour-les-blocs-2-et-3-)
     - [Comment est assurée la confidentialité des livrables (code source, rapports écrits et soutenances) ?](#comment-est-assurée-la-confidentialité-des-livrables-code-source-rapports-écrits-et-soutenances-)
     - [Quelle est la composition du jury ?](#quelle-est-la-composition-du-jury-)
-  - [Conseils pratiques](#conseils-pratiques)
-    - [Pour l'écrit](#pour-lécrit)
-    - [Pour l'oral](#pour-loral)
-      - [Message](#message)
-      - [Support](#support)
-    - [Sur l'usage des LLMs](#sur-lusage-des-llms)
   - [Contenu de la certification](#contenu-de-la-certification)
     - [Bloc 1 : Cadrer un projet de développement d'applications logicielles](#bloc-1--cadrer-un-projet-de-développement-dapplications-logicielles)
       - [Ressources utiles pour compléter ce bloc](#ressources-utiles-pour-compléter-ce-bloc)
@@ -23,10 +17,17 @@
       - [Bibliographie](#bibliographie)
     - [Bloc 3 : Coordonner et piloter un projet de développement d'applications logicielles](#bloc-3--coordonner-et-piloter-un-projet-de-développement-dapplications-logicielles)
     - [Bloc 4 : Maintenir l'application logicielle en condition opérationnelle](#bloc-4--maintenir-lapplication-logicielle-en-condition-opérationnelle)
+  - [Conseils pratiques](#conseils-pratiques)
+    - [Pour l'écrit](#pour-lécrit)
+    - [Pour l'oral](#pour-loral)
+      - [Message](#message)
+      - [Support](#support)
+    - [Sur l'usage des LLMs](#sur-lusage-des-llms)
   - [Ressources utiles](#ressources-utiles)
     - [Les outils pour publier un document technique](#les-outils-pour-publier-un-document-technique)
     - [Typographie](#typographie)
     - [Outils de dessin (schémas, diagrammes)](#outils-de-dessin-schémas-diagrammes)
+    - [Biblio](#biblio)
 
 ## La certification *Expert(e) en Développement Logiciel*
 
@@ -60,6 +61,45 @@ Les membres du jury signent une **clause de confidentialité** avant d'avoir acc
 ### Quelle est la composition du jury ?
 
 Le jury est composé de **deux professionnel·les du secteur**. Il n'y *pas* de rapporteur. Chaque jury intervient sur *un* bloc et il n'a accès qu'aux livrables associés à celui-ci.
+
+## Contenu de la certification
+
+### Bloc 1 : Cadrer un projet de développement d'applications logicielles
+
+- Établir un **cahier des charges** :
+  - Objectifs
+  - Analyse (documenter *la solution idéale*, *abstraite*) :
+    - Liste priorisée de *spécifications* ;
+  - Analyse de l'existant ;
+  - Conception (documenter *le système à produire*, *blueprints*)
+
+<!--
+Diagrammes : C4, UML, DFD, Merise
+Outils: Umlet, dia
+
+-->
+
+#### Ressources utiles pour compléter ce bloc
+
+- [Le modèle C4](https://c4model.com/) pour la visualisation de l'architecture logicielle (statique et dynamique). [Voir notamment le diagramme de contexte (system context diagram)](https://c4model.com/diagrams/system-context)
+
+### Bloc 2 : Concevoir et développer des applications logicielles
+
+#### Continuous Deployment (CD)
+
+- [Blue-Green Deployment](https://en.wikipedia.org/wiki/Blue%E2%80%93green_deployment). [Consulter l'article de M. Fowler](https://web.archive.org/web/20200110052353/https://martinfowler.com/bliki/BlueGreenDeployment.html) sur le sujet.  
+
+#### Sécurisation du système
+
+- [OWASP Top 10 2025](https://owasp.org/Top10/2025/)
+
+#### Bibliographie
+
+- [Continuous Delivery : Reliable Software Releases through Build, Test, and Deployment Automation](https://martinfowler.com/books/continuousDelivery.html), de Jez Humble et David Farley, publié chez Addison-Wesley, 2010. Voir notamment le chapitre *Rolling Back Deployments and Zero-Downtime Releases* (p 259)
+
+### Bloc 3 : Coordonner et piloter un projet de développement d'applications logicielles
+
+### Bloc 4 : Maintenir l'application logicielle en condition opérationnelle
 
 ## Conseils pratiques
 
@@ -129,46 +169,11 @@ Soutenir c'est *défendre*. C'est le moment de mettre en valeur votre travail. V
 
 ### Sur l'usage des LLMs
 
-- Ne rédigez pas avec l'IA *bêtement* : pourquoi prendrait-on le temps de parcourir un document que personne n'a pris le temps d'écrire ? Les IA sont très verbeuses et leur contenu lisse et générique. Utilisez-là à bon escient, sur des passages choisis, comme aide à la reformulation une fois vos idées posées.
+Ne rédigez *bêtement* pas avec l'IA : pourquoi prendrait-on le temps de parcourir un document que personne n'a pris le temps d'écrire ? Les IA sont très (très) verbeuses, peu synthétiques, multiplient les sections et sous-sections et leur contenu est souvent lisse et générique. 
 
-## Contenu de la certification
+Utilisez-là à bon escient, sur des *passages* choisis, comme aide à la reformulation une fois *vos idées posées*.
 
-### Bloc 1 : Cadrer un projet de développement d'applications logicielles
-
-- Établir un **cahier des charges** :
-  - Objectifs
-  - Analyse (documenter *la solution idéale*, *abstraite*) :
-    - Liste priorisée de *spécifications* ;
-  - Analyse de l'existant ;
-  - Conception (documenter *le système à produire*, *blueprints*)
-
-<!--
-Diagrammes : C4, UML, DFD, Merise
-Outils: Umlet, dia
-
--->
-
-#### Ressources utiles pour compléter ce bloc
-
-- [Le modèle C4](https://c4model.com/) pour la visualisation de l'architecture logicielle (statique et dynamique). [Voir notamment le diagramme de contexte (system context diagram)](https://c4model.com/diagrams/system-context)
-
-### Bloc 2 : Concevoir et développer des applications logicielles
-
-#### Continuous Deployment (CD)
-
-- [Blue-Green Deployment](https://en.wikipedia.org/wiki/Blue%E2%80%93green_deployment). [Consulter l'article de M. Fowler](https://web.archive.org/web/20200110052353/https://martinfowler.com/bliki/BlueGreenDeployment.html) sur le sujet.  
-
-#### Sécurisation du système
-
-- [OWASP Top 10 2025](https://owasp.org/Top10/2025/)
-
-#### Bibliographie
-
-- [Continuous Delivery : Reliable Software Releases through Build, Test, and Deployment Automation](https://martinfowler.com/books/continuousDelivery.html), de Jez Humble et David Farley, publié chez Addison-Wesley, 2010. Voir notamment le chapitre *Rolling Back Deployments and Zero-Downtime Releases* (p 259)
-
-### Bloc 3 : Coordonner et piloter un projet de développement d'applications logicielles
-
-### Bloc 4 : Maintenir l'application logicielle en condition opérationnelle
+Un mémoire ou rapport publié *par* l'IA, ça se voit (*croyez-moi*!)
 
 ## Ressources utiles
 
@@ -184,12 +189,12 @@ Le plus simple pour écrire et publier un document, est de travailler avec *de s
 
 - *"Separation of concerns"* : l'auteur·ice se concentre sur le contenu et le markup (la hiérarchie de l'information et la sémantique), l'éditeur·ice sur la mise en page. En somme, vous êtes concentré·e sur l'écriture;
 - *Une source, plusieurs publications* : à partir de simples fichiers textes et de langages à balises légers, il est possible de publier *un même contenu* vers *plusieurs formats* (PDF, HTML, XML, LateX, etc.).
-- *Environnement simple* : vous travaillez sur un fichier texte à la fois (votre document est découpé en de nombreux fichiers), facilement partageable et *versionnable* (avec git), sans distraction, et ce, peu importe la taille de votre document.
+- *Environnement simple* : vous travaillez sur un fichier texte à la fois (votre document est découpé en de nombreux fichiers), facilement partageable et *versionnable* (avec git !), sans distraction, et ce, peu importe la taille de votre document.
 - *Format texte universel* : comme les sources sont de simples fichiers textes (et non des formats binaires ou des archives), vous n'êtes dépendant·e *d'aucune technologie particulière* pour les lire et les éditer. Il sera toujours possible de lire et d'éditer *facilement* un fichier texte sur n'importe quelle machine dans 2000 ans. -t-on en dire autant d'un fichier `.doc` ou `.odt` ?.
 
-Publier revient alors à convertir les sources (ou les compiler) en un document PDF, HTML, epub, etc.
+*Publier* revient alors à *compiler* les sources en documents dans différents formats (PDF, HTML, epub, etc.)
 
-Une liste d'outils :
+Une liste (non exhaustive) de solutions :
 
 - [AsciiDoc](https://asciidoc.org/), AsciiDoc est un format markup très simple utilisé principalement pour l'écriture technique;
 - [LaTeX](https://www.latex-project.org/about/), langage et système de composition de documents. Très utilisé dans le milieu académique pour publier des papiers, mémoires, thèses ou des livres;
@@ -208,3 +213,8 @@ Une liste d'outils :
 - [Umlet](https://www.umlet.com/), excellent outil cross-platform pour réaliser des diagrammes UML *rapidement*, faciles à partager et éditer (dans l'esprit UML 1) ;
 - [dia](http://dia-installer.de/), programme open source et cross-platform pour dessiner des diagrammes structurés ;
 - [excalidraw](https://excalidraw.com/), dessiner des diagrammes rapidement avec un look and feel *fait-main*, en local ou sur le web
+
+### Biblio
+
+- [How to speak](https://www.youtube.com/watch?v=Unzc731iCUY), excellente conférence pleine de bons conseils sur comment communiquer vos idées à l'oral et à l'écrit, donnée par [Patrick Winston](https://en.wikipedia.org/wiki/Patrick_Winston). Je **recommande** de la regarder ;
+- [Se former à l'écriture et l'écriture technique](https://github.com/paul-schuhm/ecriture-technique), un dépôt listant de nombreuses ressources pour vous aider à mieux *réfléchir* et *exprimer* vos idées ;
